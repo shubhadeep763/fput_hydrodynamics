@@ -58,7 +58,7 @@ them as needed.
 
 A detailed write-up of the project, with the derivation of the hydrodynamic
 equations and the results of these simulations, is available on arXiv:
-<arXiv link to be added>.
+https://arxiv.org/abs/2606.04674.
 
 ## Requirements
 
