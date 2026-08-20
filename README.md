@@ -54,6 +54,12 @@ them as needed.
 | `equation_of_state_and_riemann_solver_shock_rarefaction.ipynb` | Builds the equation of state of the chain by quadrature in the `(P, beta)` ensemble, inverts it numerically to get `P(r, e)` and `beta(r, e)`, computes the sound speed, and then constructs the full self-similar solution of the Riemann problem for the case of a left-moving shock and a right-moving rarefaction: Hugoniot curve, rarefaction integral curve, matching of the starred states, Lax admissibility check, and the final profiles `r(x/t), u(x/t), e(x/t), P(x/t)`. Also locates the zero-sound-speed locus of the EOS. |
 | `riemann_solver_shock_shock_P0.ipynb` | Same machinery for the case where both waves are shocks. |
 
+## Reference
+
+A detailed write-up of the project, with the derivation of the hydrodynamic
+equations and the results of these simulations, is available on arXiv:
+<arXiv link to be added>.
+
 ## Requirements
 
 Python 3 with `numpy`, `scipy` (≥ 1.7, for `scipy.stats.sampling.RatioUniforms`)
